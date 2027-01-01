@@ -3,7 +3,7 @@
 **실루엣 기반 외형 모델링 및 깊이 데이터 동기화를 통한 3D 형상 복원**
 
 Additive Manufacturing WE-Meet · 2026.03 – 2026.06 · Team Function  
-이승우, 양삼렬, **설재훈**
+이승우, **설재훈**, 양삼렬
 
 WE-Meet Project Presentation 장려상 (2026.07)  
 [Project Presentation](docs/final-presentation.pptx)
